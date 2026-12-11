@@ -2,4 +2,58 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.calc-container{
+    border: 10px solid lightgrey;
+    width: 500px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.num-display{
+    border: 3px solid lightgray;
+    width: 450px;
+    height: 150px;
+    margin: 25px 0px 0px 0px ;
+}
+
+
+.numpad-btns{
+    width: 90px;
+    height: 70px;
+    border-radius: 50px;
+    border: 1px solid lightgray;
+    background-color: white;
+}
+
+.numpad-container{
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 0px;
+
+}
+
+.numpad-row{
+    display: flex;
+    justify-content: space-between;
+    /* margin-bottom: 25px; */
+    
+}
+
+.long-btn{
+    width: 210px;
 }
